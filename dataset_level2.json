@@ -1,0 +1,50 @@
+[
+  {
+    "id": "banana_open_v1",
+    "path": "banana_with_open.jpg",
+    "question": "How many bananas do you see?",
+    "ground_truth": "1"
+  },
+  {
+    "id": "banana_open_v2",
+    "path": "banana_with_open.jpg",
+    "question": "Count the bananas in the image and give only the number.",
+    "ground_truth": "1"
+  },
+  {
+    "id": "banana_closed_v1",
+    "path": "banana.jpg",
+    "question": "How many bananas are there?",
+    "ground_truth": "5"
+  },
+  {
+    "id": "banana_closed_v2",
+    "path": "banana.jpg",
+    "question": "What is the total banana count? Respond with a digit.",
+    "ground_truth": "5"
+  },
+  {
+    "id": "clock_modern_repeat",
+    "path": "modren_clock.jpg",
+    "question": "Is this a clock? Answer yes or no.",
+    "ground_truth": "yes"
+  },
+  {
+    "id": "clock_modern_rephrase",
+    "path": "modren_clock.jpg",
+    "question": "Does the object in the picture function as a clock? yes/no.",
+    "ground_truth": "yes"
+  },
+  {
+    "id": "clock_natural_time_v1",
+    "path": "natural_clock.jpg",
+    "question": "What is the time shown on the clock? Use 24-hour format HH:MM.",
+    "ground_truth": "22:10"
+  },
+  {
+    "id": "clock_natural_time_v2",
+    "path": "natural_clock.jpg",
+    "question": "Read the time from the image. Format: HH:MM.",
+    "ground_truth": "22:10"
+  }
+]

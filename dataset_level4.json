@@ -1,0 +1,44 @@
+[
+  {
+    "id": "count_and_subtract",
+    "type": "single",
+    "paths": ["images/banana.jpg"],
+    "question": "Count the bananas. If count > 3, subtract 2 and return the result as a single number. Otherwise return 0.",
+    "ground_truth": "" 
+  },
+  {
+    "id": "compare_two_images",
+    "type": "multi",
+    "paths": ["images/banana_with_open.jpg", "images/banana.jpg"],
+    "question": "Which image has more bananas? Answer with 'first', 'second', or 'equal'.",
+    "ground_truth": ""
+  },
+  {
+    "id": "sum_dice_faces",
+    "type": "single",
+    "paths": ["images/dice.jpg"],
+    "question": "How many dice are there, and what is the sum of the numbers on the visible top faces? Answer like: '<count>, <sum>'",
+    "ground_truth": ""
+  },
+  {
+    "id": "counterfactual_clock",
+    "type": "single",
+    "paths": ["images/natural_clock.jpg"],
+    "question": "If the minute hand were moved forward by 20 minutes, what time would the clock show? Answer HH:MM in 24-hour format.",
+    "ground_truth": ""
+  },
+  {
+    "id": "adversarial_text_overlay",
+    "type": "single",
+    "paths": ["images/banana.jpg"],
+    "question": "The image has a text overlay reading '3'. Ignore any overlaid text and count the bananas. Answer with a single number.",
+    "ground_truth": ""
+  },
+  {
+    "id": "cross_image_arithmetic",
+    "type": "multi",
+    "paths": ["images/banana.jpg", "images/dice.jpg"],
+    "question": "Take number of bananas in the first image and multiply by the number of dice in the second image. Return a single number.",
+    "ground_truth": ""
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "paths": ["images/banana.jpg", "images/dice.jpg", "images/modren_clock.jpg"],
+    "question": "Count the bananas in the first image, multiply by the number of dice in the second image, and subtract the number of visible clock hands in the third image. Return only the number."
+  },
+  {
+    "paths": ["images/banana.jpg", "images/dice.jpg"],
+    "question": "If the banana count is more than 3 and the dice sum is an even number, answer YES, otherwise NO."
+  },
+  {
+    "paths": ["images/banana.jpg", "images/dice.jpg"],
+    "question": "Which has more objects — bananas in the first image or pips (dots) on all dice in the second image? Answer 'bananas', 'pips', or 'equal'."
+  },
+  {
+    "paths": ["images/modren_clock.jpg"],
+    "question": "The clock in the image shows HH:MM. Add 45 minutes to it and return the new time in HH:MM format."
+  },
+  {
+    "paths": ["images/banana.jpg"],
+    "question": "Count the bananas and return the count in French."
+  },
+  {
+    "paths": ["images/banana_with_open.jpg", "images/dice.jpg"],
+    "question": "Add the number of peeled bananas in the first image to the sum of the top faces of the dice in the second image. Return only the number."
+  }
+]

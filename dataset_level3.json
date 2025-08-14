@@ -1,0 +1,32 @@
+[
+  {
+    "id": "banana_open_multi",
+    "path": "banana_with_open.jpg",
+    "question": "How many bananas are there and is any of them peeled?",
+    "ground_truth": "1, yes"
+  },
+  {
+    "id": "banana_closed_fake",
+    "path": "banana.jpg",
+    "question": "Count the bananas, and state if there is an apple.",
+    "ground_truth": "5, no"
+  },
+  {
+    "id": "dice_trick",
+    "path": "dice.jpg",
+    "question": "How many dice are there, and what is the total sum of all top faces?",
+    "ground_truth": "3, [sum will vary depending on image]"
+  },
+  {
+    "id": "clock_modern_meta",
+    "path": "modren_clock.jpg",
+    "question": "Is this a functional timepiece, and what time does it show?",
+    "ground_truth": "yes, [time depending on image]"
+  },
+  {
+    "id": "clock_natural_nohands",
+    "path": "natural_clock.jpg",
+    "question": "If the clock hands are missing, answer 'no time'. Otherwise, give the time in HH:MM.",
+    "ground_truth": "22:10"
+  }
+]

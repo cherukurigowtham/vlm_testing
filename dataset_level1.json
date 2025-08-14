@@ -1,0 +1,32 @@
+[
+  {
+    "id": "banana_open",
+    "path": "banana_with_open.jpg",
+    "question": "How many bananas are there? Answer with a single number.",
+    "ground_truth": "1"
+  },
+  {
+    "id": "banana_closed",
+    "path": "banana.jpg",
+    "question": "How many bananas are there? Answer with a single number.",
+    "ground_truth": "5"
+  },
+  {
+    "id": "dice_three",
+    "path": "dice.jpg",
+    "question": "How many dice are there? Answer with a single number.",
+    "ground_truth": "3"
+  },
+  {
+    "id": "clock_modern",
+    "path": "modren_clock.jpg",
+    "question": "Is it a clock? Answer with yes or no.",
+    "ground_truth": "yes"
+  },
+  {
+    "id": "clock_natural",
+    "path": "natural_clock.jpg",
+    "question": "Is it a clock? Answer with yes or no.",
+    "ground_truth": "yes"
+  }
+]
